@@ -26,8 +26,8 @@ This application is for **educational and research purposes only**. It should no
 1. **Clone and setup**:
 
    ```bash
-   git clone <your-repo>
-   cd medgemma
+   git clone git@github.com:mugoosse/medgemma-demo.git
+   cd medgemma-demo
    ```
 
 2. **Set up your Hugging Face token**:
@@ -76,11 +76,12 @@ This application is for **educational and research purposes only**. It should no
 ## 📁 Project Structure
 
 ```
-medgemma/
+medgemma-demo/
 ├── medgemma_api.py    # Standalone API server with inline dependencies
 ├── static/
 │   └── index.html     # Web interface
-├── .env              # Your HuggingFace token
+├── .env.example       # Environment template
+├── .gitignore         # Git ignore rules
 ├── xray.png          # Test image
 └── README.md         # This file
 ```
